@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminaria Botanica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="LOGO">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="Nosotros.html">Nosotros</a></li>
+                <li ><a class="LastLi" href="Suscripcion.html">Log In</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="form-compra">
+        <h1>Finalizar compra</h1>
+        <form action="CompraLista.html" method="post">
+            <label for="direccion">Dirección de entrega:</label>
+            <input type="text" id="direccion" name="direccion" required>
+
+            <label for="producto">Producto a comprar:</label>
+            <select id="producto" name="producto" required>
+                <option value="">Selecciona un producto</option>
+                <option value="Emotiflora">Emotiflora</option>
+                <option value="Lumiora">Lumiora</option>
+                <option value="Aromalia">Aromalia</option>
+                <option value="Susurraviento">Susurraviento</option>
+                <option value="Nebulosa verde">Nebulosa verde</option>
+                <option value="Heliocroma">Heliocroma</option>
+            </select>
+
+            <label for="tarjeta">Número de tarjeta:</label>
+            <input type="text" id="tarjeta" name="tarjeta" maxlength="19" pattern="\d{16,19}" required placeholder="XXXX XXXX XXXX XXXX">
+
+            <label for="codigo">Código de seguridad:</label>
+            <input type="password" id="codigo" name="codigo" maxlength="4" pattern="\d{3,4}" required placeholder="XXX">
+
+            <label for="vencimiento">Fecha de vencimiento:</label>
+            <input type="month" id="vencimiento" name="vencimiento" required>
+
+            <button type="submit">Comprar</button>
+        </form>
+    </section>
+    </main>
+    <footer>
+        <div>
+            <img src="img/logoInsta.png" alt="Instagram">
+            <img src="img/logoWsp.png" alt="Whatsapp">
+            <img src="img/logoYt.png" alt="Youtube">
+        </div>
+        <div>
+            <form action="index.html" method="post">
+                <input type="text" name="Opinion" placeholder="Dejanos tu Opinion">
+            </form>
+        </div>
+        <h5>©2025 Dhaka - Photography by Melman</h5>
+    </footer>
+</body>
+</html>
